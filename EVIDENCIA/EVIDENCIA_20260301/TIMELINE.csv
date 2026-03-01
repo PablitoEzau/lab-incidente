@@ -1,0 +1,44 @@
+timestamp_utc,fuente,evento,ip,detalle
+2026-03-01T06:52:43Z,web_access,HTTP 200,181.115.171.115,GET / rid=6c63d8824349c1a2d8df9c3436af9aa7
+2026-03-01T06:52:45Z,web_access,HTTP 404,181.115.171.115,GET /favicon.ico rid=cffd353d5e0493133c67cd203291b312
+2026-03-01T06:52:45Z,app,APP_EVENT,-,2026-03-01T06:52:45Z level=warn event=404 path=/favicon.ico
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=645ec552-296f-4282-abff-7d09a4539d3f
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=fbb01059-6979-4afa-87bd-a38b2433c38b
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=e5cef3e4-5722-42f3-b677-ed212e6d3f23
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=06482aff-cb1e-40a2-a0bb-7a25bf2b47d0
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=72cf64fd-cac5-4ab9-b1af-e091b5c6b90e
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=6026aa28-b8e5-4d88-bfdc-722490589f62
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=6f5b2cf3-1b46-42e8-b543-af6eac8ca05c
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=8ee97011-7069-4323-aa25-feee34c75cbd
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=5c76c254-4401-4288-9dac-c110fa6bd68b
+2026-03-01T06:59:58Z,web_access,HTTP 200,127.0.0.1,GET /ok rid=3874f31e-9f2e-4a2a-8dc9-cb55bfeeff5d
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-1 rid=5db20879-9318-43bd-8640-bf5d163cb915
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-2 rid=32bf99c1-0a31-4394-8ec4-4cde1b00e095
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-3 rid=fd4def1f-7776-45a7-b178-fb8dedab188a
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-4 rid=52c2bf0f-0a64-47f8-9dc2-e85d8b41283e
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-5 rid=16b0dca5-2fc1-4993-b04f-9d77ba9e8a6d
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-6 rid=16a56fb5-304d-4c4f-8467-0a604865ab64
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-7 rid=a5344cd2-560b-442e-9006-c0edc5b6acd4
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-8 rid=5a496673-ebf3-4e4f-86cd-9f44030e676e
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-9 rid=31096eb6-1ab7-4d0f-aafa-6fc810809753
+2026-03-01T07:00:12Z,web_access,HTTP 404,127.0.0.1,GET /no-existe-10 rid=41ab8be9-b24b-4500-9e4c-1ec52b6d8610
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-1
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-2
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-3
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-4
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-5
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-6
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-7
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-8
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-9
+2026-03-01T07:00:12Z,app,APP_EVENT,-,2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-10
+2026-03-01T07:00:20Z,web_access,HTTP 500,127.0.0.1,GET /boom rid=e67fac2b-9607-497a-8cb0-d3727eaee30b
+2026-03-01T07:00:20Z,web_access,HTTP 500,127.0.0.1,GET /boom rid=046118be-7698-4440-b42a-c1c0c6e4de92
+2026-03-01T07:00:20Z,web_access,HTTP 500,127.0.0.1,GET /boom rid=3e671859-0ef2-467c-8161-f37dcd183a52
+2026-03-01T07:00:20Z,web_access,HTTP 500,127.0.0.1,GET /boom rid=241890ba-6f07-479f-b861-55d874dcdefb
+2026-03-01T07:00:20Z,web_access,HTTP 500,127.0.0.1,GET /boom rid=e7db69c4-e0fd-4b73-bfeb-8e0d22275d6e
+2026-03-01T07:00:20Z,app,APP_EVENT,-,2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z,app,APP_EVENT,-,2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z,app,APP_EVENT,-,2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z,app,APP_EVENT,-,2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z,app,APP_EVENT,-,2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>

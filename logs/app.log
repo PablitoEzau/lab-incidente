@@ -1,0 +1,16 @@
+2026-03-01T06:52:45Z level=warn event=404 path=/favicon.ico
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-1
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-2
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-3
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-4
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-5
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-6
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-7
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-8
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-9
+2026-03-01T07:00:12Z level=warn event=404 path=/no-existe-10
+2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>
+2026-03-01T07:00:20Z level=error event=500 path=/boom err=<InternalServerError '500: Internal Server Error'>

@@ -1,0 +1,7 @@
+timestamp,fuente,evento,usuario,ip,puerto,detalle
+-,ssh_debug,SSH_FAIL,lab,127.0.0.1,43062,Failed password for lab from 127.0.0.1 port 43062 ssh2
+-,ssh_debug,SSH_FAIL,lab,127.0.0.1,43062,Failed password for lab from 127.0.0.1 port 43062 ssh2
+-,ssh_debug,SSH_FAIL,lab,127.0.0.1,43062,Failed password for lab from 127.0.0.1 port 43062 ssh2
+-,ssh_debug,SSH_FAIL,lab,127.0.0.1,42498,Failed password for lab from 127.0.0.1 port 42498 ssh2
+-,ssh_debug,SSH_SUCCESS,lab,127.0.0.1,50652,Accepted password for lab from 127.0.0.1 port 50652 ssh2
+-,ssh_debug,SSH_SUCCESS,lab,127.0.0.1,44742,Accepted password for lab from 127.0.0.1 port 44742 ssh2
